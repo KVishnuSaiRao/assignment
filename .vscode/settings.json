@@ -1,0 +1,5 @@
+{
+    "git.terminalGitEditor": true,
+    "git.enableSmartCommit": true,
+    "git.enableCommitSigning": true
+}
